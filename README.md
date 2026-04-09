@@ -83,16 +83,21 @@ Further analysis is recommended to validate whether the observed monthly pattern
 ## Supporting Charts
 
 #### Default Parameters Results Table (Figure 1)
+
 ![Default Parameters Results Table](./images/Results%20Default%20Parameters.png)
 
 #### Recall Focused Hyperparameter Opimization Results Table (Figure 2)
+
 ![Recall Focused Results Table](./images/Results%20Recall%20Focused.png)
 
 #### Month Feature Contribution (Figure 3)
+
 ![Month Feature Contribution](./images/Month%20Feature%20Contribution.png)
 
 #### Day Feature Contribution (Figure 4)
+
 ![Day Feature Contribution](./images/Day%20Feature%20Contribution.png)
 
 #### Top Performing Features (Figure 5)
+
 ![Top Performing Features](./images/Top%20Performing%20Features.png)
