@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project evaluates and compares the performance of multiple classification models to predict the success of phone-based marketing campaigns for bank term deposit products. Data is from a Portuguese banking institution and is a collection of the results of multiple marketing campaigns. Data was sourced from the [UCI Machine Learning repository](https://archive.ics.uci.edu/dataset/222/bank+marketing) and more information can be gathered from the [CRISP-DM-BANK pdf](CRISP-DM-BANK.pdf) included.
+This project evaluates and compares the performance of multiple classification models to predict the success of phone-based marketing campaigns for bank term deposit products. Data is from a Portuguese banking institution and is a collection of the results of multiple marketing campaigns. Data was sourced from the [UCI Machine Learning repository](https://archive.ics.uci.edu/dataset/222/bank+marketing) and more information can be gathered from the [CRISP-DM-BANK pdf](CRISP-DM-BANK.pdf) included. Analysis is completed in this [notebook](./analysis.ipynb).
 
 ## Bottom Line Up Front
 
